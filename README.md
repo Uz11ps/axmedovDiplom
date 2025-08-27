@@ -321,8 +321,7 @@ Made with ❤️ by [Axmedov](https://github.com/Uz11ps)
 
 ## 👨‍💻 Автор
 
-**Разработчик:** [Ваше имя]
-**Email:** your.email@example.com
+**Разработчик:** uz1ps
 **Дата:** 2024
 
 ---
