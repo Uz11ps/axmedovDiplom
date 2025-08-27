@@ -1,0 +1,38 @@
+# Конфиденциальные файлы
+config/database.php
+.env
+.env.local
+
+# Временные файлы и кеш
+temp/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Зависимости
+vendor/
+node_modules/
+composer.lock
+package-lock.json
+
+# Загруженные файлы пользователей
+uploads/
+files/
+
+# Системные файлы
+*.bak
+*.backup
+*.sql.backup
+
+# Локальные настройки разработки
+local_config.php
+debug.php
+test_*.php
